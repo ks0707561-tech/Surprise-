@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7fb">
+  <title>Happy First Anniversary, Hubbyyy ❤️</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #64273f;
+      --berry: #8f315a;
+      --rose: #a83d67;
+      --paper: #fff7fb;
+      --pink: #f3c2d5;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: linear-gradient(145deg, #fff7fb, #f9dce9);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    section {
+      min-height: 100svh;
+      padding: 55px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    h1, h2 { color: var(--berry); text-align: center; }
+    h1 { font-size: clamp(36px, 9vw, 68px); margin: 0 0 12px; }
+    h2 { font-size: clamp(28px, 6vw, 48px); margin: 0 0 18px; }
+    .sub { color: #8b596c; font: 16px/1.6 Arial, sans-serif; text-align: center; }
+    .envelope {
+      width: min(88vw, 430px);
+      height: 270px;
+      position: relative;
+      margin: 35px;
+      cursor: pointer;
+      filter: drop-shadow(0 18px 25px #7a315333);
+      perspective: 900px;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .envbody {
+      position: absolute;
+      inset: 0;
+      background: #fff5f8;
+      border: 2px solid #d58aa7;
+      border-radius: 12px;
+    }
+    .flap {
+      position: absolute;
+      inset: 0 0 auto;
+      width: 100%;
+      height: 64%;
+      background: var(--pink);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      transform-origin: top;
+      transition: transform 1s;
+      z-index: 3;
+      border: 2px solid #d58aa7;
+      backface-visibility: hidden;
+    }
+    .peek {
+      position: absolute;
+      left: 8%;
+      top: 15%;
+      width: 84%;
+      height: 76%;
+      display: grid;
+      align-content: center;
+      gap: 7px;
+      background: white;
+      border-radius: 9px;
+      padding: 20px;
+      text-align: center;
+      z-index: 2;
+      transition: transform 1s;
+      font: 16px Arial, sans-serif;
+    }
+    .envelope.open .flap { transform: rotateX(180deg); }
+    .envelope.open .peek { transform: translateY(-110px); transition-delay: .3s; }
+    .card {
+      width: min(94vw, 800px);
+      padding: clamp(22px, 5vw, 38px);
+      border-radius: 26px;
+      background: #ffffffdd;
+      border: 1px solid #e6abc2;
+      box-shadow: 0 15px 45px #6e23401c;
+    }
+    .letter { font-size: clamp(16px, 2.4vw, 18px); line-height: 1.8; }
+    .photos {
+      width: min(1000px, 95vw);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+      gap: 18px;
+      margin-top: 25px;
+    }
+    .photo {
+      min-width: 0;
+      padding: 9px 9px 20px;
+      background: #fff;
+      box-shadow: 0 10px 28px #42152b22;
+      transform: rotate(var(--r, -2deg));
+    }
+    .photo:nth-child(even) { --r: 2deg; }
+    .photo-art {
+      aspect-ratio: 3 / 4;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background: linear-gradient(145deg, #fce5ee, #eeb6cc);
+      color: #9c4569;
+      font-size: clamp(42px, 8vw, 72px);
+    }
+    .photo-art span { filter: drop-shadow(0 5px 8px #8f315a22); }
+    .cap { margin-top: 10px; text-align: center; font: 14px "Comic Sans MS", cursive, sans-serif; }
+    button {
+      border: 0;
+      border-radius: 999px;
+      padding: 13px 22px;
+      background: var(--rose);
+      color: #fff;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 15px;
+    }
+    button:hover { background: #8f315a; }
+    button:focus-visible, .envelope:focus-visible { outline: 3px solid #64273f; outline-offset: 5px; }
+    footer { padding: 25px; color: #87556b; text-align: center; font: 14px Arial, sans-serif; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section id="home" aria-labelledby="welcome-title">
+      <h1 id="welcome-title">Happy First Anniversary<br>Hubbyyy 🥹❤️🧿</h1>
+      <p class="sub">I made a little something just for you...</p>
+      <div class="envelope" id="env" role="button" tabindex="0" aria-label="Open the anniversary letter" aria-expanded="false">
+        <div class="envbody" aria-hidden="true"></div>
+        <div class="peek" aria-hidden="true">💌<br><b>For my handsome mann</b><small>tap the envelope</small></div>
+        <div class="flap" aria-hidden="true"></div>
+      </div>
+      <p class="sub"><b>Tap the envelope to open 💗</b></p>
+    </section>
+
+    <section id="letter" aria-labelledby="letter-title">
+      <h2 id="letter-title">💌 A letter for you</h2>
+      <div class="card letter">
+        Happy first anniversary hubbyyy 🥹❤️🧿<br><br>
+        I wish ki tuc hmesha khush te baba ji sanu eda hi naal rkhn😌💕 dino din mnu tade nl pyar vdi ja rehaaa🫠🫀 tadi achayia te tade pyar ne mnu tade lyi deewana bna ta aa🫣🩷 tadi eyes ch jdo mei dekhdi aa n kithe hor dekhn nu e ni jee krda🫠💘👀 mnu aj v oh din ni bhulda jdo tuc propose kita c...oh meri life da best ni bestessttttt dayyy c sbto jada memorableee te khaass 🥹💕🪬<br><br>
+        I loveee youuuu myyy babyyyy 😌❤️🫂💋 mei jina v tada kr pavagi osto hmesha vd kragi te tuhanuuu hmeshaaaaa pyaar krdi rvagiii 😌💕🌸😚🧿<br><br>
+        Once again happy anniversary to myyy handsome mann 😌❤️🪬
+      </div>
+    </section>
+
+    <section aria-labelledby="memories-title">
+      <h2 id="memories-title">📸 Our Little Memories</h2>
+      <p class="sub">Every picture has a little piece of us. 🥹❤️</p>
+      <div class="photos" aria-label="Anniversary memory cards">
+        <figure class="photo"><div class="photo-art" aria-hidden="true"><span>❤️</span></div><figcaption class="cap">My favorite person 🥹</figcaption></figure>
+        <figure class="photo"><div class="photo-art" aria-hidden="true"><span>🫂</span></div><figcaption class="cap">Every moment with you 💕</figcaption></figure>
+        <figure class="photo"><div class="photo-art" aria-hidden="true"><span>🧿</span></div><figcaption class="cap">Us, always ✨</figcaption></figure>
+      </div>
+    </section>
+
+    <section aria-label="A promise for us">
+      <div class="card" style="text-align:center">
+        <div style="font-size:55px" aria-hidden="true">🫂❤️🧿</div>
+        <h2>Still choosing you.</h2>
+        <p class="sub" style="font-size:18px;line-height:1.7">dino din mnu tade nl pyar vdi ja rehaaa 🫠🫀<br>te tuhanuuu hmeshaaaaa pyaar krdi rvagiii 😌💕🌸</p>
+        <button type="button" id="back-to-top">Back to the beginning 💗</button>
+      </div>
+    </section>
+  </main>
+  <footer>Made with way too much love 🥹❤️</footer>
+  <script>
+    const envelope = document.getElementById('env');
+    function openLetter() {
+      const isOpen = envelope.classList.toggle('open');
+      envelope.setAttribute('aria-expanded', String(isOpen));
+    }
+    envelope.addEventListener('click', openLetter);
+    envelope.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openLetter();
+      }
+    });
+    document.getElementById('back-to-top').addEventListener('click', () => {
+      document.getElementById('home').scrollIntoView({ behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
